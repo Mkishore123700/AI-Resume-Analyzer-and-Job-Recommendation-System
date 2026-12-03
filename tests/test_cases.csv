@@ -1,0 +1,8 @@
+test_case,input_type,expected_result
+TC01,Text containing Python and SQL,Python and SQL detected
+TC02,Resume with Pandas and Power BI,Data Analyst role should rank relatively high
+TC03,Resume with NLP and Transformers,NLP Engineer role should rank relatively high
+TC04,PDF with selectable text,Text extracted from PDF
+TC05,DOCX with paragraphs,Text extracted from DOCX
+TC06,Unsupported TXT file,Clear file type validation error
+TC07,Resume without known skills,No-skill message displayed

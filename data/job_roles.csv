@@ -1,0 +1,8 @@
+job_role,required_skills
+Data Analyst,"python, sql, excel, pandas, power bi, statistics, data analysis"
+Machine Learning Engineer,"python, machine learning, scikit-learn, fastapi, docker, pandas, numpy"
+AI Engineer,"python, deep learning, llm, rag, apis, tensorflow, pytorch"
+NLP Engineer,"python, nlp, transformers, hugging face, deep learning, apis"
+Computer Vision Engineer,"python, opencv, cnn, yolo, deep learning, pytorch"
+Python Developer,"python, django, flask, fastapi, rest api, sql, git"
+Frontend Developer,"html, css, javascript, react, git, rest api"

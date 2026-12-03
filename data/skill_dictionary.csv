@@ -1,0 +1,6 @@
+category,skills_semicolon_separated
+Programming,Python;Java;JavaScript;C++;C#;SQL
+Data & ML,Machine Learning;Deep Learning;NLP;Computer Vision;Pandas;NumPy;scikit-learn;TensorFlow;PyTorch;OpenCV;YOLO
+Web & APIs,HTML;CSS;React;Flask;Django;FastAPI;REST API;APIs
+Databases,MySQL;SQLite;PostgreSQL;MongoDB
+Cloud & Tools,Docker;Git;GitHub;AWS;Azure;Power BI;Excel;Tableau;Linux;MLflow;Hugging Face;Transformers;RAG;.NET
